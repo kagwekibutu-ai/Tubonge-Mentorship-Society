@@ -175,8 +175,6 @@ const revealSelectors = [
 '.program-card',
 '.impact-photo',
 '.impact-card',
-'.member',
-'.partner-card',
 '.contact-info',
 '.contact-form'
 ];
