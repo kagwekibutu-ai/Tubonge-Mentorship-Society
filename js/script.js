@@ -1,17 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
 
 const site = document.getElementById('site');
-const DESIGN_WIDTH = 1200;
-
-function fitSite() {
-if (!site) return;
-const scale = Math.min(window.innerWidth / DESIGN_WIDTH, 1);
-site.style.zoom = scale;
-}
-
-fitSite();
-window.addEventListener('resize', fitSite);
-window.addEventListener('orientationchange', fitSite);
 
 const toggle = document.getElementById('menu-toggle');
 const navLinks = document.getElementById('nav-links');
